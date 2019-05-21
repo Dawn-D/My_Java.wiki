@@ -1,0 +1,3 @@
+Welcome to the My_Java wiki!
+This is my first time to use wiki.
+Finding more......
